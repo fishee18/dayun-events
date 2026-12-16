@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-15 20:02:57",
-  "updated_date": "2026-12-15",
+  "updated_at": "2026-12-16 12:04:28",
+  "updated_date": "2026-12-16",
   "since": "2026-09-01",
   "venue": {
     "stadium": "深圳大运中心体育场",
     "gymnasium": "深圳大运中心体育馆"
   },
   "count": 6,
-  "new_count": 3,
+  "new_count": 0,
   "sources": [
     "gd",
     "manual"
